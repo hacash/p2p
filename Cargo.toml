@@ -1,0 +1,10 @@
+[package]
+name = "p2p"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.49.0", features = ["io-util", "macros", "net", "rt", "sync", "time"] }
+
+[dev-dependencies]
+tokio = { version = "1.49.0", features = ["rt-multi-thread"] }
